@@ -1,5 +1,8 @@
 name: Unzip
-on: [push, workflow_dispatch]
+on: [push, workflow_dispname:name: Unzip
+on: [push, workflow_dipermissions: contents: writespatch]
+permissions: contents: write
+jobs:atch]
 jobs:
   unzip:
     runs-on: ubuntu-latest
